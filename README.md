@@ -1,9 +1,6 @@
 # Hirschberg's Algorithm — Edit Distance Visualizer
 
-An interactive, step-by-step visualization of **Hirschberg's space-optimal edit distance algorithm**, deployable on GitHub Pages.
-
-## 🚀 Live Demo
-Deploy to GitHub Pages by pushing the repo and enabling Pages from the `main` branch root.
+An interactive, step-by-step visualization of **Hirschberg's space-optimal edit distance algorithm**.
 
 ## Features
 - **Input** two strings (up to 20 chars) with configurable insert/delete/substitution costs
