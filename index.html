@@ -52,18 +52,10 @@
     <section id="result-section" class="result-section hidden">
 
       <!-- Stats -->
-      <div class="result-banner glass-card">
-        <div class="result-stat">
+      <div class="result-banner glass-card" style="justify-content: center; text-align: center;">
+        <div class="result-stat" style="flex: none;">
           <span class="stat-label">Edit Distance</span>
           <span class="stat-value" id="edit-distance">—</span>
-        </div>
-        <div class="result-stat">
-          <span class="stat-label">Space Complexity</span>
-          <span class="stat-value" id="space-used">—</span>
-        </div>
-        <div class="result-stat">
-          <span class="stat-label">Time Complexity</span>
-          <span class="stat-value" id="time-complexity">-</span>
         </div>
       </div>
 
@@ -82,38 +74,14 @@
       <div class="glass-card stepper-card">
         <h2 class="section-title">Step-by-Step DP Matrix</h2>
 
-        <div class="stepper-layout">
-          <!-- Matrix -->
-          <div class="matrix-zone">
-            <div id="matrix-container" class="matrix-scroll"></div>
-            <div class="matrix-legend">
-              <span class="mleg"><span class="mleg-box fwd"></span>Forward pass</span>
-              <span class="mleg"><span class="mleg-box bwd"></span>Backward pass</span>
-              <span class="mleg"><span class="mleg-box on-path"></span>Finalized Path</span>
-            </div>
-            
-            <div class="trace-container hidden" id="trace-container">
-              <div class="trace-label">Discovered Path Nodes (Trace):</div>
-              <div class="trace-nodes" id="trace-nodes"></div>
-            </div>
+        <div class="stepper-layout-blocks">
+          <div class="fragments-wrapper">
+             <div id="fragments-container" class="fragments-container"></div>
           </div>
-
+          
           <!-- Step info panel -->
-          <div class="step-info-panel">
-            <div class="step-counter" id="step-counter">Step 0 / 0</div>
-            <!-- Subproblem info -->
-            <div id="subproblem-info" class="subproblem-info hidden">
-              <div class="sp-row"><span class="sp-label">A slice:</span><span class="sp-val" id="sp-a"></span></div>
-              <div class="sp-row"><span class="sp-label">B slice:</span><span class="sp-val" id="sp-b"></span></div>
-              <div class="sp-row"><span class="sp-label">Depth:</span><span class="sp-val" id="sp-depth"></span></div>
-              <div class="sp-row"><span class="sp-label">Phase:</span><span class="sp-val" id="sp-phase"></span></div>
-            </div>
-
-            <!-- Score rows (shown only on split steps) -->
-            <div id="score-panel" class="score-panel hidden">
-              <div class="score-panel-title">Score Rows at Split</div>
-              <div id="score-rows-content"></div>
-            </div>
+          <div class="step-info-panel-blocks" style="margin-top: 1.5rem; text-align: center;">
+            <div class="step-counter" id="step-counter" style="font-size: 1.2rem; font-weight: bold; color: var(--text-muted);">Step 0 / 0</div>
           </div>
         </div>
 

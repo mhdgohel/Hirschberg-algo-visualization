@@ -669,3 +669,76 @@ body {
   color: var(--text-muted);
   border-top: 1px solid var(--border);
 }
+.fragments-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px;
+  background: var(--bg);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  min-height: 120px;
+  align-items: center;
+  justify-content: center;
+}
+
+.fragment-block {
+  background: var(--panel-bg);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  min-width: 140px;
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow);
+}
+
+.fragment-block.status-unsolved {
+  border-color: var(--text-muted);
+  opacity: 0.7;
+}
+
+.fragment-block.status-solving {
+  border-color: var(--accent);
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+  transform: scale(1.05);
+  z-index: 10;
+}
+
+.fragment-block.status-solved {
+  border-color: var(--green);
+  background: rgba(16, 185, 129, 0.05);
+}
+
+.frag-str {
+  letter-spacing: 3px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text);
+  background: var(--cell-bg);
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--cell-border);
+}
+
+.frag-status {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-top: 5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.frag-dist {
+  color: var(--green);
+  font-weight: 800;
+  font-size: 0.95rem;
+  margin-top: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
