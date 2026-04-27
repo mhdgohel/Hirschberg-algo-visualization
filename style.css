@@ -112,7 +112,6 @@ body {
   color: var(--text-muted);
 }
 
-/* glass card (renamed to panel logic, kept class for HTML compat) */
 .glass-card {
   background: var(--panel-bg);
   border: 1px solid var(--border);

@@ -109,8 +109,6 @@
   <script>
     const themeChk = document.getElementById('theme-toggle-chk');
     
-    // Set initial state based on OS preference (only if user hasn't explicitly toggled yet, 
-    // but here we just check matchMedia for default)
     if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
       document.documentElement.setAttribute('data-theme', 'light');
       themeChk.checked = true;

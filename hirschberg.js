@@ -1,5 +1,5 @@
 /* ============================================================
-   Hirschberg's Algorithm – Block Visualization
+   Hirschberg's Algorithm - Step-by-step Visualization
    ============================================================ */
 
 let globalA = '', globalB = '';
